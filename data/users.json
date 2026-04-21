@@ -1,0 +1,10 @@
+[
+  {
+    "description": "正常添加用户",
+    "user": {
+      "firstName": "John",
+      "lastName": "Doe",
+      "email": "john.doe@example.com"
+    }
+  }
+]
